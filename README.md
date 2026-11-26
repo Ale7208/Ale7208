@@ -4,19 +4,21 @@
 
 ## About Me
 
-I'm passionate about technology, video games, and cars. I enjoy exploring new tools, learning independently, and developing personal projects in my free time.
+I enjoy exploring technology, experimenting with software, and figuring out how things work. I spend some of my free time trying out new tools and working on personal projects.
 
-I'm currently exploring the world of web development, GitHub, and various internet technologies. I love experimenting, understanding how things work, and finding solutions to different challenges.
+I'm particularly interested in web development, video games, and the technology behind them. I enjoy turning ideas into projects, trying different approaches, and seeing what I can create.
 
-I also enjoy discovering new things, playing video games, and sharing interesting projects and what I learn with others.
+Most of my projects come from curiosity and a desire to learn. I'm also a big fan of cars and automotive technology.
 
-## What I Like
+This is where I share some of my projects, experiments, and things I build along the way.
 
-- Technology and innovation
-- Web development
-- Video games
+## Interests
+
+- Software and web development
+- Video games and technology
 - Cars and automotive technology
-- Exploring new tools
+- Ambitious projects
+- Exploring new technologies
 
 ## GitHub Stats
 
