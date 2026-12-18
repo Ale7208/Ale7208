@@ -30,4 +30,5 @@ I'm a minor, and I prefer not to share my exact age publicly.
 
 ## Connect with me
 
+[![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://ale7208.itch.io/)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1193372841714925609D)
