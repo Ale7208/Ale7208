@@ -12,6 +12,8 @@ Most of my projects come from curiosity and a desire to learn. I'm also a big fa
 
 This is where I share some of my projects, experiments, and things I build along the way.
 
+I'm under 18, and I choose not to share my exact age publicly.
+
 ## Interests
 
 - Software and web development
